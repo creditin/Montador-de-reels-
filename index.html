@@ -210,10 +210,7 @@
         display:inline-flex; align-items:center; gap:8px; justify-content:center;
       }
       .btn:active{ transform:scale(.97); }
-      .btn-gravar{ background:#0d0d0d; color:var(--yellow); flex:1; min-width:150px; }
-      @media (prefers-color-scheme: dark){ .btn-gravar{ background:var(--yellow); color:#0d0d0d; } }
       .btn-copy{ background:var(--surface); color:var(--ink); border-color:var(--line); }
-      .btn-wa{ background:#1faa55; color:#fff; text-decoration:none; }
 
       /* ---------- Gancho e Virada em destaque ---------- */
       .gancho{
@@ -271,42 +268,6 @@
       .rule-strip p{ margin:0; font-size:.94rem; color:#d8d8d2; max-width:70ch; }
       footer{ margin-top:30px; text-align:center; color:var(--ink-faint); font-size:.85rem; }
       footer strong{ color:var(--ink); }
-
-      /* ---------- Teleprompter ---------- */
-      .tp{
-        position:fixed; inset:0; background:#050505; color:#fff; z-index:60;
-        display:none; flex-direction:column;
-      }
-      .tp.open{ display:flex; }
-      .tp-top{
-        display:flex; align-items:center; gap:10px; padding:12px 14px;
-        padding-top:max(12px, env(safe-area-inset-top));
-      }
-      .tp-top .tp-title{ font-weight:800; font-size:.9rem; flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-      .tp-timer{ font-family:"Anton", sans-serif; font-size:1.3rem; color:var(--yellow); min-width:64px; text-align:center; }
-      .tp-scroll{ flex:1; overflow-y:auto; padding:8vh 22px 30vh; scroll-behavior:auto; }
-      .tp-line{
-        font-size:clamp(1.5rem, 6.4vw, 2.2rem); font-weight:800; line-height:1.35;
-        margin:0 0 1.1em; color:#5a5a5a; transition:color .25s;
-      }
-      .tp-line small{
-        display:block; font-size:.42em; letter-spacing:.18em; text-transform:uppercase;
-        color:var(--yellow); font-weight:900; margin-bottom:.4em;
-      }
-      .tp-line.active{ color:#fff; }
-      .tp-line.done{ color:#3d3d3d; }
-      .tp-controls{
-        display:flex; gap:8px; align-items:center; padding:12px 14px;
-        padding-bottom:max(12px, env(safe-area-inset-bottom), var(--bottom-padding, 0px));
-        background:#0d0d0d; border-top:1px solid #262626; flex-wrap:wrap;
-      }
-      .tp-controls button{
-        font-family:inherit; font-weight:800; border-radius:10px; cursor:pointer;
-        border:1.5px solid #333; background:#1b1b1b; color:#fff; padding:10px 16px; font-size:.92rem;
-      }
-      .tp-controls .play{ background:var(--yellow); color:#0d0d0d; border-color:var(--yellow); flex:1; }
-      .tp-controls label{ font-size:.8rem; font-weight:700; color:#bbb; display:flex; align-items:center; gap:8px; }
-      .tp-controls input[type="range"]{ width:110px; min-height:2.75rem; }
 
       .registry .used-item{
         display:flex; gap:12px; align-items:flex-start;
@@ -382,7 +343,6 @@
           <ul>
             <li><strong>Legenda pronta</strong> em cada Reel, já com o mesmo CTA de comando único do roteiro — é só copiar e colar.</li>
             <li><strong>Texto de tela</strong>: as frases que aparecem escritas enquanto você fala (quem assiste sem som continua até o fim).</li>
-            <li><strong>Teleprompter</strong>: o botão “Gravar com teleprompter” rola o roteiro na tela, no seu ritmo, com cronômetro de 30 segundos.</li>
             <li><strong>Direção de gravação</strong>: onde olhar, o gesto e o corte de cada trecho.</li>
             <li><strong>Horário</strong>: grave de manhã e poste no fim da tarde, quando seu público sai do trabalho e pega o celular.</li>
           </ul>
@@ -410,21 +370,6 @@
         Simulações pelo WhatsApp: Samila (85) 99440-9719 · Marcelino (85) 99203-2558
       </footer>
     </main>
-
-    <!-- Teleprompter -->
-    <div class="tp" id="teleprompter" role="dialog" aria-label="Teleprompter">
-      <div class="tp-top">
-        <div class="tp-title" id="tpTitle">Roteiro</div>
-        <div class="tp-timer" id="tpTimer">0:00</div>
-        <button type="button" id="tpClose" style="font-family:inherit;font-weight:800;border-radius:10px;border:1.5px solid #333;background:#1b1b1b;color:#fff;padding:10px 16px;cursor:pointer;">Fechar ✕</button>
-      </div>
-      <div class="tp-scroll" id="tpScroll"></div>
-      <div class="tp-controls">
-        <button type="button" class="play" id="tpPlay">▶ Ler roteiro</button>
-        <button type="button" id="tpRestart">↺ Recomeçar</button>
-        <label>Velocidade <input type="range" id="tpSpeed" min="20" max="140" value="55" /></label>
-      </div>
-    </div>
 
     <div class="toast" id="toast" role="status"></div>
 
@@ -728,7 +673,6 @@
       { capa: ["ELE ENTREGA", "DE BICICLETA"], gancho: "Ele entrega comida de bicicleta, no sol do meio-dia, enquanto a moto dele tá parada na loja esperando ele acreditar.", kw: "COMENTAR · MOTO", warren: "A · Encoraja os sonhos", origem: "Par do dia · Reel 2 (versão antiga)", motivo: "erro de realidade local — a cena foi montada com aluguel de moto, prática que não existe em Itapajé; aqui tem mototaxistas. Substituído por “O PONTO TÁ CHEIO. ELE, A PÉ”" }
     ];
 
-    var WA_LINK = "https://wa.me/5585994409719";
     var viewOffset = 0; // dias a partir de hoje
     var toastTimer = null;
 
@@ -819,10 +763,8 @@
           '<div><p class="sec-title">Direção de gravação</p><ul class="direcao">' + dirHtml + '</ul></div>' +
           '<div><p class="sec-title">Legenda pronta</p><div class="legenda">' + esc(reel.legenda) + '</div></div>' +
           '<div class="actions">' +
-            '<button type="button" class="btn btn-gravar" data-tp="' + (num - 1) + '">▶ Gravar com teleprompter</button>' +
-            '<button type="button" class="btn btn-copy" data-copy-legenda="' + (num - 1) + '">Copiar legenda</button>' +
             '<button type="button" class="btn btn-copy" data-copy-roteiro="' + (num - 1) + '">Copiar roteiro</button>' +
-            '<a class="btn btn-wa" href="' + WA_LINK + '" target="_blank" rel="noopener">WhatsApp da simulação</a>' +
+            '<button type="button" class="btn btn-copy" data-copy-legenda="' + (num - 1) + '">Copiar legenda</button>' +
           '</div>' +
           crivoPartesHtml(reel) +
         '</div>' +
@@ -876,12 +818,6 @@
     }
 
     function bindCardButtons(){
-      var tpBtns = document.querySelectorAll("[data-tp]");
-      for (var i = 0; i < tpBtns.length; i++){
-        tpBtns[i].addEventListener("click", function(){
-          openTeleprompter(currentPair[parseInt(this.getAttribute("data-tp"), 10)]);
-        });
-      }
       var legBtns = document.querySelectorAll("[data-copy-legenda]");
       for (var j = 0; j < legBtns.length; j++){
         legBtns[j].addEventListener("click", function(){
@@ -905,79 +841,6 @@
     document.getElementById("prevDay").addEventListener("click", function(){ viewOffset--; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
     document.getElementById("nextDay").addEventListener("click", function(){ viewOffset++; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
     document.getElementById("todayBtn").addEventListener("click", function(){ viewOffset = 0; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
-
-    /* ---------------- Teleprompter ---------------- */
-    var tp = document.getElementById("teleprompter");
-    var tpScroll = document.getElementById("tpScroll");
-    var tpTimerEl = document.getElementById("tpTimer");
-    var tpPlayBtn = document.getElementById("tpPlay");
-    var tpPlaying = false, tpRaf = null, tpStart = null, tpElapsed = 0, tpTimerInt = null;
-
-    function openTeleprompter(reel){
-      document.getElementById("tpTitle").textContent = reel.capa[0] + " " + reel.capa[1];
-      tpScroll.innerHTML = reel.roteiro.map(function(seg, i){
-        return '<p class="tp-line" data-line="' + i + '"><small>' + esc(seg.stage) + ' · ' + esc(seg.t) + '</small>' + esc(seg.txt) + '</p>';
-      }).join("");
-      tpScroll.scrollTop = 0;
-      tpElapsed = 0; tpStart = null;
-      tpTimerEl.textContent = "0:00";
-      tp.classList.add("open");
-      document.body.style.overflow = "hidden";
-      setPlaying(false);
-      markActiveLine();
-    }
-    function closeTeleprompter(){
-      setPlaying(false);
-      tp.classList.remove("open");
-      document.body.style.overflow = "";
-    }
-    function setPlaying(on){
-      tpPlaying = on;
-      tpPlayBtn.textContent = on ? "⏸ Pausar" : "▶ Ler roteiro";
-      if (on){
-        tpStart = performance.now() - tpElapsed;
-        tpRaf = requestAnimationFrame(tpTick);
-        tpTimerInt = setInterval(updateTimer, 250);
-      } else {
-        if (tpRaf) cancelAnimationFrame(tpRaf);
-        if (tpTimerInt) clearInterval(tpTimerInt);
-      }
-    }
-    function updateTimer(){
-      if (!tpStart) return;
-      var s = Math.floor((performance.now() - tpStart) / 1000);
-      tpElapsed = performance.now() - tpStart;
-      tpTimerEl.textContent = Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2);
-      tpTimerEl.style.color = s > 30 ? "#ff5a4d" : "";
-    }
-    function tpTick(){
-      if (!tpPlaying) return;
-      var speed = parseInt(document.getElementById("tpSpeed").value, 10); // px por segundo (aprox.)
-      tpScroll.scrollTop += speed / 60;
-      markActiveLine();
-      if (tpScroll.scrollTop + tpScroll.clientHeight >= tpScroll.scrollHeight - 4){
-        setPlaying(false); showToast("Fim do roteiro. Mandou bem!");
-        return;
-      }
-      tpRaf = requestAnimationFrame(tpTick);
-    }
-    function markActiveLine(){
-      var lines = tpScroll.querySelectorAll(".tp-line");
-      var mid = tpScroll.scrollTop + tpScroll.clientHeight * 0.38;
-      for (var i = 0; i < lines.length; i++){
-        var el = lines[i];
-        var top = el.offsetTop, bottom = top + el.offsetHeight;
-        el.classList.toggle("active", mid >= top && mid < bottom);
-        el.classList.toggle("done", bottom <= mid);
-      }
-    }
-    tpPlayBtn.addEventListener("click", function(){ setPlaying(!tpPlaying); });
-    document.getElementById("tpRestart").addEventListener("click", function(){
-      setPlaying(false); tpScroll.scrollTop = 0; tpElapsed = 0; tpStart = null;
-      tpTimerEl.textContent = "0:00"; tpTimerEl.style.color = ""; markActiveLine();
-    });
-    document.getElementById("tpClose").addEventListener("click", closeTeleprompter);
-    tpScroll.addEventListener("scroll", markActiveLine);
 
     render();
     </script>
