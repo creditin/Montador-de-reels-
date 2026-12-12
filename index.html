@@ -215,6 +215,75 @@
       .btn-copy{ background:var(--surface); color:var(--ink); border-color:var(--line); }
       .btn-wa{ background:#1faa55; color:#fff; text-decoration:none; }
 
+      /* ---------- O Cérebro do Montador · 4 filtros ---------- */
+      .brain{
+        margin-top:22px; background:#0d0d0d; color:#eee;
+        border-radius:var(--radius); padding:24px 20px 20px;
+        border-bottom:6px solid var(--yellow);
+      }
+      .brain-kicker{
+        font-size:.74rem; font-weight:900; letter-spacing:.16em; text-transform:uppercase; color:var(--yellow); margin:0 0 8px;
+      }
+      .brain h2{
+        font-family:"Anton", sans-serif; font-weight:400; text-transform:uppercase;
+        font-size:clamp(1.55rem, 5vw, 2.3rem); line-height:1.08; margin:0 0 10px; color:#fff;
+      }
+      .brain h2 em{ font-style:normal; color:var(--yellow); }
+      .brain .brain-intro{ margin:0; color:#d8d8d2; font-size:.96rem; max-width:72ch; }
+      .brain .brain-intro strong{ color:#fff; }
+      .brain-grid{ display:grid; grid-template-columns:1fr; gap:14px; margin-top:18px; }
+      @media (min-width:860px){ .brain-grid{ grid-template-columns:1fr 1fr; } }
+      .filter{
+        background:#191919; border:1.5px solid #333; border-radius:12px; padding:18px;
+      }
+      .filter-head{ display:flex; align-items:flex-start; gap:12px; margin-bottom:10px; }
+      .filter-num{
+        flex:none; width:42px; height:42px; border-radius:10px;
+        background:var(--yellow); color:#0d0d0d;
+        font-family:"Anton", sans-serif; font-size:1.15rem;
+        display:flex; align-items:center; justify-content:center;
+      }
+      .filter h3{ margin:0; font-size:1.02rem; line-height:1.25; color:#fff; }
+      .filter h3 span{ display:block; font-size:.78rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--yellow); margin-top:3px; }
+      .filter p{ margin:0 0 10px; font-size:.92rem; color:#d8d8d2; }
+      .filter p strong, .filter li strong{ color:#fff; }
+      .filter ul{ margin:0; padding-left:18px; }
+      .filter li{ font-size:.9rem; color:#d8d8d2; margin-bottom:6px; }
+      .warren-moves{ list-style:none; margin:12px 0 0; padding:0; display:flex; flex-direction:column; gap:8px; }
+      .warren-moves li{
+        display:flex; gap:10px; align-items:flex-start; margin:0;
+        background:#111; border:1px solid #2c2c2c; border-radius:9px; padding:10px 11px;
+      }
+      .warren-letter{
+        flex:none; width:26px; height:26px; border-radius:7px;
+        background:var(--yellow); color:#0d0d0d; font-weight:900; font-size:.82rem;
+        display:flex; align-items:center; justify-content:center; margin-top:1px;
+      }
+      .warren-moves b{ color:#fff; display:block; font-size:.9rem; }
+      .warren-moves span{ font-size:.86rem; color:#c9c9c3; }
+      .brain-check{
+        margin-top:16px; background:var(--yellow); color:#0d0d0d; border-radius:10px; padding:14px 16px;
+        font-size:.94rem; font-weight:700; line-height:1.5;
+      }
+      .brain-check strong{ font-weight:900; }
+
+      /* Selo de Warren dentro de cada Reel */
+      .warren-badge{
+        border:1.5px solid #0d0d0d; border-radius:10px; padding:11px 13px;
+        background:var(--surface); display:flex; flex-direction:column; gap:2px;
+      }
+      @media (prefers-color-scheme: dark){ .warren-badge{ border-color:var(--yellow); } }
+      .warren-badge .warren-label{
+        font-size:.7rem; font-weight:900; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
+      }
+      .warren-badge strong{ font-size:.96rem; color:var(--ink); }
+      .warren-badge strong .warren-chip{
+        display:inline-block; background:#0d0d0d; color:var(--yellow); border-radius:6px;
+        padding:2px 8px; margin-right:7px; font-size:.8rem; letter-spacing:.04em;
+      }
+      @media (prefers-color-scheme: dark){ .warren-badge strong .warren-chip{ background:var(--yellow); color:#0d0d0d; } }
+      .warren-badge .warren-why{ font-size:.88rem; color:var(--ink-soft); }
+
       /* ---------- Info sections ---------- */
       .grid2{ display:grid; grid-template-columns:1fr; gap:22px; margin-top:26px; }
       @media (min-width:860px){ .grid2{ grid-template-columns:1fr 1fr; } }
@@ -309,7 +378,7 @@
           <div class="wordmark">CREDITI<span>Veículos e Soluções Financeiras · Itapajé-CE</span></div>
         </div>
         <h1>Montador de <em>Reels</em></h1>
-        <p>Dois roteiros novos por dia, montados em cima das dores reais de quem procura crédito: parcela que assusta, golpe que apavora, margem que libera. Capa forte, fala curta de até 30 segundos e <strong style="color:#fff">um único comando no CTA</strong> por Reel — ou comentar, ou salvar o WhatsApp, ou compartilhar, ou seguir. Nunca dois juntos. Hoje tem <strong style="color:#fff">dois pares EXTRA</strong> — e o par EXTRA 2 muda a fonte dos assuntos: nada de começar pelo catálogo de produtos. Os Reels nascem da <strong style="color:#fff">vida real brasileira fora do banco</strong> — mercadinho, lotérica, grupo da família, nome emprestado — e o produto só entra no fim, como alívio.</p>
+        <p>Dois roteiros novos por dia, montados em cima das dores reais de quem procura crédito: parcela que assusta, golpe que apavora, margem que libera. Capa forte, fala curta de até 30 segundos e <strong style="color:#fff">um único comando no CTA</strong> por Reel — ou comentar, ou salvar o WhatsApp, ou compartilhar, ou seguir. Nunca dois juntos. Hoje tem <strong style="color:#fff">dois pares EXTRA</strong> — e o par EXTRA 2 muda a fonte dos assuntos: nada de começar pelo catálogo de produtos. Os Reels nascem da <strong style="color:#fff">vida real brasileira fora do banco</strong> — mercadinho, lotérica, grupo da família, nome emprestado — e o produto só entra no fim, como alívio. E nenhum Reel entra sem passar pelos <strong style="color:#fff">4 filtros do Cérebro do Montador</strong> — Warren, Schwartz, MrBeast e Hormozi + Ícaro — na seção logo abaixo, com o movimento de Warren indicado em cada cartão.</p>
         <div class="todayline">
           <span class="datepill" id="datePill">Hoje</span>
           <span class="countpill" id="countPill">2 Reels para gravar</span>
@@ -325,6 +394,70 @@
         <button type="button" id="nextDay">Próximo dia →</button>
         <span class="daylabel" id="dayLabel"></span>
       </nav>
+
+      <section class="brain" aria-label="O Cérebro do Montador — os 4 filtros">
+        <p class="brain-kicker">Método oficial e permanente · aprovado em 12/12/2026</p>
+        <h2>O Cérebro do Montador — <em>os 4 filtros</em></h2>
+        <p class="brain-intro">Todo Reel novo, a partir de agora, <strong>só entra no Montador se passar pelos 4 filtros abaixo</strong>. E cada Reel do dia indica, no próprio cartão, <strong>em qual dos 5 movimentos de Warren ele se apoia</strong> — é o primeiro filtro, e nenhum Reel nasce sem ele.</p>
+
+        <div class="brain-grid">
+          <article class="filter">
+            <div class="filter-head">
+              <div class="filter-num">1</div>
+              <h3>Blair Warren <span>A bússola · persuasão em uma frase</span></h3>
+            </div>
+            <p>As pessoas fazem qualquer coisa por quem faz uma destas 5 coisas por elas. <strong>Cada Reel nasce de UM movimento só</strong> — é ele que decide a cena, o gancho e o inimigo:</p>
+            <ul class="warren-moves">
+              <li><span class="warren-letter">A</span><div><b>Encoraja os sonhos delas</b><span>O carro próprio, a moto do trabalho, a casa em paz.</span></div></li>
+              <li><span class="warren-letter">B</span><div><b>Justifica os fracassos delas</b><span>“Não foi você — foi a parcela errada. Ninguém te explicou.”</span></div></li>
+              <li><span class="warren-letter">C</span><div><b>Acalma os medos delas</b><span>Golpe do Pix, nome sujo, benefício bloqueado.</span></div></li>
+              <li><span class="warren-letter">D</span><div><b>Confirma as suspeitas delas</b><span>“O banco esconde isso de propósito.”</span></div></li>
+              <li><span class="warren-letter">E</span><div><b>Ajuda a jogar pedras nos inimigos delas</b><span>Inimigos nomeados: o agiota, o banco que some, o golpista.</span></div></li>
+            </ul>
+          </article>
+
+          <article class="filter">
+            <div class="filter-head">
+              <div class="filter-num">2</div>
+              <h3>Eugene Schwartz <span>O desejo · canalizar, nunca criar</span></h3>
+            </div>
+            <p>Ninguém cria desejo: <strong>só se canaliza o que já existe na cabeça da pessoa</strong>. Por isso:</p>
+            <ul>
+              <li><strong>Proibido abrir o Reel pelo produto.</strong> Abrir sempre pelo desejo ou pelo medo que a pessoa já acordou sentindo.</li>
+              <li><strong>Respeitar o nível de consciência:</strong> quem nem sabe que tem um problema recebe <strong>cena e dor</strong>; quem já está comparando recebe <strong>caminho e prova</strong>.</li>
+              <li>O produto só aparece no fim, como o alívio da cena que a pessoa já viveu.</li>
+            </ul>
+          </article>
+
+          <article class="filter">
+            <div class="filter-head">
+              <div class="filter-num">3</div>
+              <h3>MrBeast <span>A retenção · segundo a segundo</span></h3>
+            </div>
+            <p><strong>Cada segundo renova o contrato com quem assiste.</strong> Se um trecho não dá motivo pro próximo, ele é reescrito:</p>
+            <ul>
+              <li>O gancho abre uma <strong>pergunta que não se resolve</strong> — a resposta não vem no meio.</li>
+              <li>A tensão <strong>escala a cada trecho</strong>: vergonha, medo ou raiva crescendo frase a frase.</li>
+              <li>A <strong>virada só nos últimos segundos</strong>, junto do CTA de comando único.</li>
+            </ul>
+          </article>
+
+          <article class="filter">
+            <div class="filter-head">
+              <div class="filter-num">4</div>
+              <h3>Alex Hormozi + Ícaro de Carvalho <span>A oferta e a fala</span></h3>
+            </div>
+            <p>A saída apresentada precisa parecer <strong>o caminho óbvio</strong> — e ser falada como conversa, não como anúncio:</p>
+            <ul>
+              <li><strong>Fácil de entender</strong>, sem promessa de aprovação, valor ou prazo — a liberação depende da análise.</li>
+              <li>Na <strong>linguagem da própria audiência de Itapajé</strong>, do jeito que ela fala em casa, no trabalho e no grupo da família.</li>
+              <li>A pessoa tem que sentir que <strong>pensou aquilo sozinha</strong> — e a Crediti vira a referência que ela procura quando o assunto é banco, crédito e dinheiro.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="brain-check"><strong>Conferência antes de entrar:</strong> Warren — nasceu de 1 movimento? · Schwartz — abriu pelo desejo/medo, não pelo produto? · MrBeast — cada trecho puxa o próximo e a virada ficou pro fim? · Hormozi + Ícaro — a saída é o caminho óbvio, falado na língua da audiência? Se um filtro falhar, o Reel não entra: reescreve.</div>
+      </section>
 
       <section class="reels" id="reels"></section>
 
@@ -404,6 +537,7 @@
       [
         {
           tema: "Financiamento de carro e moto",
+          warren: { letra: "B", nome: "Justifica os fracassos", pq: "Não foi você — foi a parcela errada que te mostraram." },
           cena: "A cena: a pessoa sai da loja feliz com a simulação, chega em casa, faz a conta no papel… e descobre que a parcela que falaram não é a parcela que fecha no fim do mês.",
           capa: ["VOCÊ VIU A", "PARCELA ERRADA"],
           roteiro: [
@@ -420,6 +554,7 @@
         },
         {
           tema: "Golpe do Pix antecipado",
+          warren: { letra: "E", nome: "Joga pedras nos inimigos", pq: "O inimigo nomeado é o golpista que pede Pix pra “liberar” empréstimo." },
           cena: "A cena: a pessoa precisando de dinheiro, aflita, recebe a mensagem “é só fazer um Pix que o empréstimo cai na hora”. Ela paga… e o dinheiro some junto com quem prometeu.",
           capa: ["PEDIU PIX?", "É GOLPE"],
           roteiro: [
@@ -439,6 +574,7 @@
       [
         {
           tema: "Consignado INSS · nova margem",
+          warren: { letra: "A", nome: "Encoraja os sonhos", pq: "A folga no mês que a margem nova pode abrir no benefício." },
           cena: "A cena: o salário mínimo vai subir e o aposentado ouve no vizinho que “liberou dinheiro novo” — mas ninguém explica quanto, nem se ele tem direito.",
           capa: ["MARGEM NOVA", "DO INSS"],
           roteiro: [
@@ -455,6 +591,7 @@
         },
         {
           tema: "Empréstimo com garantia de veículo",
+          warren: { letra: "A", nome: "Encoraja os sonhos", pq: "Sair do aperto sem vender o carro — ele continua seu, em uso." },
           cena: "A cena: a pessoa olha pro carro na garagem todo dia, sem imaginar que aquele carro parado ali pode ser a saída — sem vender, sem ficar a pé.",
           capa: ["SEU CARRO", "VALE DINHEIRO"],
           roteiro: [
@@ -474,6 +611,7 @@
       [
         {
           tema: "Dinheiro esquecido · Valores a Receber (BCB)",
+          warren: { letra: "D", nome: "Confirma as suspeitas", pq: "Tem dinheiro seu parado no banco — e ninguém te avisou." },
           cena: "A cena: a pessoa ralando o mês inteiro sem saber que pode ter dinheiro dela, parado, esquecido num banco — esperando só uma consulta.",
           capa: ["DINHEIRO SEU", "ESQUECIDO?"],
           roteiro: [
@@ -490,6 +628,7 @@
         },
         {
           tema: "Consignado CLT",
+          warren: { letra: "B", nome: "Justifica os fracassos", pq: "Não era falta de direito: ninguém te contou que CLT também pode." },
           cena: "A cena: o trabalhador de carteira assinada ouve “crédito é só pra aposentado” a vida inteira — e continua pagando juros de cartão sem saber que tem uma opção mais leve.",
           capa: ["CLT TAMBÉM", "TEM CRÉDITO"],
           roteiro: [
@@ -509,6 +648,7 @@
       [
         {
           tema: "Financiamento · as 5 dúvidas que travam a compra",
+          warren: { letra: "C", nome: "Acalma os medos", pq: "Acalma o medo de financiar no escuro, sem saber parcela, entrada e regras." },
           cena: "A cena: a pessoa quer o carro ou a moto, mas fica paralisada com as mesmas perguntas na cabeça — e desiste sem nunca ter perguntado pra ninguém.",
           capa: ["5 PERGUNTAS", "ANTES DE FINANCIAR"],
           roteiro: [
@@ -525,6 +665,7 @@
         },
         {
           tema: "Empréstimo na conta de luz",
+          warren: { letra: "C", nome: "Acalma os medos", pq: "Acalma quem já ouviu tanto “não” que desistiu de tentar." },
           cena: "A cena: chega a conta de luz alta, o mês aperta, e a pessoa acha que quem tá com o nome sujo não tem nenhuma porta aberta.",
           capa: ["A CONTA DE LUZ", "PODE AJUDAR"],
           roteiro: [
@@ -544,6 +685,7 @@
       [
         {
           tema: "BPC/LOAS · biometria e prova de vida",
+          warren: { letra: "C", nome: "Acalma os medos", pq: "Acalma o medo do benefício bloqueado de repente." },
           cena: "A cena: o benefício do BPC bloqueia de repente, a família entra em pânico sem saber o motivo — e muitas vezes é só biometria ou prova de vida pendente.",
           capa: ["BPC BLOQUEOU?", "CALMA"],
           roteiro: [
@@ -560,6 +702,7 @@
         },
         {
           tema: "Portabilidade do consignado INSS",
+          warren: { letra: "B", nome: "Justifica os fracassos", pq: "Não foi você — foi o contrato antigo, com a parcela pesada de anos atrás." },
           cena: "A cena: o aposentado paga há anos uma parcela alta de um consignado antigo, sem saber que pode levar aquele contrato pra uma condição melhor.",
           capa: ["PORTABILIDADE", "VALE A PENA?"],
           roteiro: [
@@ -579,6 +722,7 @@
       [
         {
           tema: "Abono salarial PIS/Pasep",
+          warren: { letra: "A", nome: "Encoraja os sonhos", pq: "Um dinheiro que já é seu por direito, esperando ser sacado." },
           cena: "A cena: todo ano tem gente com abono salarial liberado e esquecido na conta — dinheiro de direito, que volta se ninguém sacar.",
           capa: ["SEU ABONO", "TÁ LIBERADO?"],
           roteiro: [
@@ -595,6 +739,7 @@
         },
         {
           tema: "Seguro auto e de moto",
+          warren: { letra: "C", nome: "Acalma os medos", pq: "Acalma o medo de perder, num minuto de azar, o que levou anos pra comprar." },
           cena: "A cena: a pessoa rala anos pra comprar o carro ou a moto, sai rodando sem seguro — e um minuto de azar pode levar tudo embora.",
           capa: ["SEM SEGURO?", "UM MINUTO MUDA TUDO"],
           roteiro: [
@@ -614,6 +759,7 @@
       [
         {
           tema: "Antecipação do FGTS · saque-aniversário",
+          warren: { letra: "D", nome: "Confirma as suspeitas", pq: "Seu FGTS rende quase nada enquanto você paga os juros mais caros." },
           cena: "A cena: o FGTS fica parado rendendo quase nada, enquanto a pessoa paga juros altíssimos no cartão — sem saber que pode antecipar o saque-aniversário.",
           capa: ["FGTS PARADO", "RENDENDO NADA"],
           roteiro: [
@@ -630,6 +776,7 @@
         },
         {
           tema: "Nome negado na hora da compra",
+          warren: { letra: "B", nome: "Justifica os fracassos", pq: "Ouvir “não aprovou” no caixa não é culpa sua — e não é o fim da linha." },
           cena: "A cena: a pessoa escolhe o produto, chega no caixa feliz… e ouve “não aprovou” na frente de todo mundo. A vergonha dessa hora ninguém esquece.",
           capa: ["NEGADO", "NA FRENTE DE TODOS"],
           roteiro: [
@@ -652,6 +799,7 @@
     var EXTRA_TODAY = [
       {
         tema: "EXTRA · Agiota na porta",
+          warren: { letra: "E", nome: "Joga pedras nos inimigos", pq: "O inimigo nomeado é o agiota que cobra na porta, na frente da família." },
         cena: "A cena: cobrança de agiota na porta de casa, na frente da família — vergonha e paz roubada. A tensão escala da batida na porta até a venda do que a pessoa usa pra trabalhar.",
         capa: ["O AGIOTA", "BATEU NA PORTA"],
         roteiro: [
@@ -669,6 +817,7 @@
       },
       {
         tema: "EXTRA · O desconto no benefício da mãe",
+          warren: { letra: "D", nome: "Confirma as suspeitas", pq: "Tem desconto pingando no benefício dela que ninguém nunca explicou." },
         cena: "A cena: idosa recebendo menos todo mês sem entender o desconto; a família descobre no extrato. A tensão escala do desconto silencioso até a descoberta de meses de desconto não reconhecido.",
         capa: ["OLHA O EXTRATO", "DA SUA MÃE"],
         roteiro: [
@@ -690,6 +839,7 @@
     var EXTRA2_TODAY = [
       {
         tema: "EXTRA 2 · Emprestou o nome, ficou com a dívida",
+          warren: { letra: "B", nome: "Justifica os fracassos", pq: "A dívida não nasceu de uma compra sua — veio do nome emprestado." },
         cena: "A cena: o pedido de nome emprestado dentro da família — dor brasileira clássica, fora de qualquer catálogo de produto. O produto não aparece: o assunto é a vida real, e a Crediti entra só como quem avisa.",
         capa: ["SEU NOME", "NÃO É FIADOR"],
         roteiro: [
@@ -707,6 +857,7 @@
       },
       {
         tema: "EXTRA 2 · O caderno do mercadinho",
+          warren: { letra: "A", nome: "Encoraja os sonhos", pq: "Voltar a comprar de cabeça erguida no mesmo mercadinho." },
         cena: "A cena: o fiado da caderneta no mercadinho do bairro — vergonha local, real, que nenhum banco grande enxerga. O crédito só entra no fim, como alívio.",
         capa: ["A DÍVIDA", "DO CADERNINHO"],
         roteiro: [
@@ -769,6 +920,11 @@
       var scriptHtml = reel.roteiro.map(function(seg){
         return '<li><span class="time">' + esc(seg.t) + '</span><p><span class="stage">' + esc(seg.stage) + '</span>' + esc(seg.txt) + '</p></li>';
       }).join("");
+      var warrenHtml = reel.warren ?
+        '<div><p class="sec-title">Filtro 1 · Movimento de Warren deste Reel</p>' +
+        '<div class="warren-badge"><span class="warren-label">Blair Warren · a bússola</span>' +
+        '<strong><span class="warren-chip">' + esc(reel.warren.letra) + '</span>' + esc(reel.warren.nome) + '</strong>' +
+        '<span class="warren-why">' + esc(reel.warren.pq) + '</span></div></div>' : '';
       var telaHtml = reel.tela.map(function(s){ return '<span>' + esc(s) + '</span>'; }).join("");
       var dirHtml = reel.direcao.map(function(s){ return '<li>' + esc(s) + '</li>'; }).join("");
       var fullScript = reel.roteiro.map(function(seg){ return seg.txt; }).join("\n\n");
@@ -782,6 +938,7 @@
         '</div></div>' +
         '<div class="reel-body">' +
           '<div><p class="sec-title">A cena (o que a pessoa vive)</p><p class="dor">' + esc(reel.cena) + '</p></div>' +
+          warrenHtml +
           '<div><p class="sec-title">Roteiro falado</p><ol class="script">' + scriptHtml + '</ol></div>' +
           '<div><p class="sec-title">Texto na tela</p><div class="screen-texts">' + telaHtml + '</div></div>' +
           '<div class="cta"><p class="sec-title">CTA · um único, falado no fim</p><p>“' + esc(reel.cta) + '”</p>' +
@@ -831,7 +988,7 @@
           html += '<div class="used-item">' +
             '<div class="used-date">' + fmtShort(d) + '</div>' +
             '<div><div class="used-cover">' + esc(r.capa[0]) + ' ' + esc(r.capa[1]) + '</div>' +
-            '<div class="used-hook">Gancho: “' + esc(r.roteiro[0].txt) + '” · CTA único: ' + esc(r.kw) + '</div></div>' +
+            '<div class="used-hook">Gancho: “' + esc(r.roteiro[0].txt) + '” · CTA único: ' + esc(r.kw) + (r.warren ? ' · Warren ' + esc(r.warren.letra) + ' · ' + esc(r.warren.nome) : '') + '</div></div>' +
             (isToday ? '<span class="used-tag">HOJE</span>' : '') +
           '</div>';
         }
@@ -843,7 +1000,7 @@
         html += '<div class="used-item">' +
           '<div class="used-date">' + fmtShort(ed) + '</div>' +
           '<div><div class="used-cover">' + esc(er.capa[0]) + ' ' + esc(er.capa[1]) + '</div>' +
-          '<div class="used-hook">Gancho: “' + esc(er.roteiro[0].txt) + '” · CTA único: ' + esc(er.kw) + ' · Par EXTRA de retenção</div></div>' +
+          '<div class="used-hook">Gancho: “' + esc(er.roteiro[0].txt) + '” · CTA único: ' + esc(er.kw) + (er.warren ? ' · Warren ' + esc(er.warren.letra) + ' · ' + esc(er.warren.nome) : '') + ' · Par EXTRA de retenção</div></div>' +
           '<span class="used-tag">EXTRA</span>' + (eToday ? '<span class="used-tag">HOJE</span>' : '') +
         '</div>';
       }
@@ -854,7 +1011,7 @@
         html += '<div class="used-item">' +
           '<div class="used-date">' + fmtShort(xd) + '</div>' +
           '<div><div class="used-cover">' + esc(xr.capa[0]) + ' ' + esc(xr.capa[1]) + '</div>' +
-          '<div class="used-hook">Gancho: “' + esc(xr.roteiro[0].txt) + '” · CTA único: ' + esc(xr.kw) + ' · Par EXTRA 2 · vida real brasileira</div></div>' +
+          '<div class="used-hook">Gancho: “' + esc(xr.roteiro[0].txt) + '” · CTA único: ' + esc(xr.kw) + (xr.warren ? ' · Warren ' + esc(xr.warren.letra) + ' · ' + esc(xr.warren.nome) : '') + ' · Par EXTRA 2 · vida real brasileira</div></div>' +
           '<span class="used-tag">EXTRA 2</span>' + (xToday ? '<span class="used-tag">HOJE</span>' : '') +
         '</div>';
       }
@@ -880,6 +1037,7 @@
         rotBtns[k].addEventListener("click", function(){
           var r = currentPair[parseInt(this.getAttribute("data-copy-roteiro"), 10)];
           var txt = "CAPA: " + r.capa[0] + " " + r.capa[1] + "\n\n" +
+            (r.warren ? "MOVIMENTO DE WARREN: " + r.warren.letra + " · " + r.warren.nome + " — " + r.warren.pq + "\n\n" : "") +
             r.roteiro.map(function(s){ return "[" + s.t + "] " + s.txt; }).join("\n\n");
           copyText(txt, "Roteiro copiado.");
         });
