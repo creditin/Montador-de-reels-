@@ -829,10 +829,10 @@
       for (var k = 0; k < rotBtns.length; k++){
         rotBtns[k].addEventListener("click", function(){
           var r = currentPair[parseInt(this.getAttribute("data-copy-roteiro"), 10)];
-          var txt = "CAPA: " + r.capa[0] + " " + r.capa[1] + "\n\n" +
-            (r.warren ? "MOVIMENTO DE WARREN: " + r.warren.letra + " · " + r.warren.nome + " — " + r.warren.pq + "\n\n" : "") +
-            (r.crivo ? "CRIVO DOS 4 FILTROS: " + r.crivo + "\n\n" : "") +
-            r.roteiro.map(function(s){ return "[" + s.t + "] " + s.txt; }).join("\n\n");
+          var txt = "TÍTULO: " + r.capa[0] + " " + r.capa[1] + "\n\n" +
+            "GANCHO: " + r.roteiro[0].txt + "\n\n" +
+            "ROTEIRO: " + r.roteiro.slice(1, r.roteiro.length - 1).map(function(s){ return s.txt; }).join("\n") + "\n\n" +
+            "CTA: " + r.cta;
           copyText(txt, "Roteiro copiado.");
         });
       }
