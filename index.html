@@ -309,10 +309,10 @@
           <div class="wordmark">CREDITI<span>Veículos e Soluções Financeiras · Itapajé-CE</span></div>
         </div>
         <h1>Montador de <em>Reels</em></h1>
-        <p>Dois roteiros novos por dia, montados em cima das dores reais de quem procura crédito: parcela que assusta, golpe que apavora, margem que libera. Capa forte, fala curta de até 30 segundos e <strong style="color:#fff">um único comando no CTA</strong> por Reel — ou comentar, ou salvar o WhatsApp, ou compartilhar, ou seguir. Nunca dois juntos.</p>
+        <p>Dois roteiros novos por dia, montados em cima das dores reais de quem procura crédito: parcela que assusta, golpe que apavora, margem que libera. Capa forte, fala curta de até 30 segundos e <strong style="color:#fff">um único comando no CTA</strong> por Reel — ou comentar, ou salvar o WhatsApp, ou compartilhar, ou seguir. Nunca dois juntos. Hoje tem <strong style="color:#fff">par EXTRA</strong> com estrutura de retenção total.</p>
         <div class="todayline">
           <span class="datepill" id="datePill">Hoje</span>
-          <span class="countpill">2 Reels para gravar</span>
+          <span class="countpill" id="countPill">2 Reels para gravar</span>
           <span class="countpill">Até 30s cada</span>
         </div>
       </div>
@@ -327,6 +327,11 @@
       </nav>
 
       <section class="reels" id="reels"></section>
+
+      <section class="rule-strip" style="margin-top:22px;" aria-label="Regra de retenção">
+        <h3>Regra de retenção — vale para todo Reel a partir de agora</h3>
+        <p><strong style="color:#fff;">Prender até o fim não é sorte, é estrutura:</strong> 1) o gancho abre uma pergunta ou uma curiosidade <strong style="color:#fff;">sem entregar a resposta</strong> — a resposta só vem no fim; 2) a cena do meio <strong style="color:#fff;">escala em tensão</strong> — vergonha, medo ou raiva crescendo a cada frase; 3) a <strong style="color:#fff;">virada e o alívio só aparecem nos últimos segundos</strong>, junto do CTA de comando único. Se o roteiro entregar a resposta no meio, ele não entra no Montador. Os dois Reels EXTRA de hoje (12/12) já nasceram nessa estrutura.</p>
+      </section>
 
       <section class="panel registry" style="margin-top:26px;">
         <h3>Já usados — não repetir</h3>
@@ -359,8 +364,8 @@
       </div>
 
       <section class="rule-strip">
-        <h3>A regra de ouro dos assuntos</h3>
-        <p>Cada roteiro nasce de uma reclamação real que o público joga nos comentários dos bancos e das financeiras: parcela escondida, atendimento que some, golpe que ninguém explica, benefício bloqueado sem aviso. A Crediti entra como quem resolve e orienta — sem prometer aprovação, valor ou prazo, porque a liberação sempre depende da análise. Crédito com responsabilidade.</p>
+        <h3>A regra de ouro dos assuntos + retenção</h3>
+        <p>Cada roteiro nasce de uma reclamação real que o público joga nos comentários dos bancos e das financeiras: parcela escondida, atendimento que some, golpe que ninguém explica, benefício bloqueado sem aviso. A Crediti entra como quem resolve e orienta — sem prometer aprovação, valor ou prazo, porque a liberação sempre depende da análise. E agora com a regra de retenção valendo no Montador inteiro: pergunta aberta no gancho, tensão que escala e virada só no fim. Crédito com responsabilidade.</p>
       </section>
 
       <footer>
@@ -642,6 +647,45 @@
       ]
     ];
 
+    /* ---------- PAR EXTRA · 12/12/2026 · estrutura de retenção ---------- */
+    var EXTRA_DATE = new Date(2026, 11, 12);
+    var EXTRA_TODAY = [
+      {
+        tema: "EXTRA · Agiota na porta",
+        cena: "A cena: cobrança de agiota na porta de casa, na frente da família — vergonha e paz roubada. A tensão escala da batida na porta até a venda do que a pessoa usa pra trabalhar.",
+        capa: ["O AGIOTA", "BATEU NA PORTA"],
+        roteiro: [
+          { t: "0–3s", stage: "Gancho · pergunta aberta", txt: "A pior parte de dever não é a dívida. É o agiota batendo na sua porta na hora do almoço." },
+          { t: "3–10s", stage: "A cena escala", txt: "A família toda ouvindo. Os vizinhos olhando. E você sem saber o que dizer." },
+          { t: "10–19s", stage: "A tensão sobe", txt: "Tem gente aqui em Itapajé vendendo a moto que usa pra trabalhar, vendendo a geladeira, vendendo a paz — pra pagar juro que come o salário inteiro todo mês." },
+          { t: "19–26s", stage: "A virada · só no fim", txt: "E o que mais dói: muita dessa dívida podia estar num banco, com parcela no papel, data certa e ninguém batendo na sua porta. A pessoa só nunca ficou sabendo." },
+          { t: "26–30s", stage: "CTA · um só", txt: "Salva meu WhatsApp que tá aparecendo na tela, pra antes de vender o que você usa pra trabalhar, a gente ver se existe outro caminho pra sua dívida." }
+        ],
+        tela: ["NINGUÉM MERECE SER COBRADO NA PORTA"],
+        cta: "Salva meu WhatsApp que tá aparecendo na tela, pra antes de vender o que você usa pra trabalhar, a gente ver se existe outro caminho pra sua dívida.",
+        kw: "SALVAR O WHATSAPP",
+        direcao: ["Tom baixo e sério, sem sorrir; pausa de 1 segundo depois da primeira frase.", "Não entregue a saída no meio: segure a tensão até os 19 segundos — a virada é só no fim.", "No CTA, aponte pro WhatsApp na tela, como quem oferece uma saída antes da próxima venda."],
+        legenda: "Dever não é vergonha. Vergonha é pagar juro de agiota sem saber que existe outro caminho. Salva o WhatsApp da tela 👆 #creditiitapaje #itapaje #dividas"
+      },
+      {
+        tema: "EXTRA · O desconto no benefício da mãe",
+        cena: "A cena: idosa recebendo menos todo mês sem entender o desconto; a família descobre no extrato. A tensão escala do desconto silencioso até a descoberta de meses de desconto não reconhecido.",
+        capa: ["OLHA O EXTRATO", "DA SUA MÃE"],
+        roteiro: [
+          { t: "0–3s", stage: "Gancho · pergunta aberta", txt: "Pega o extrato do benefício da sua mãe hoje. Sério. Olha hoje." },
+          { t: "3–11s", stage: "A cena escala", txt: "Todo mês cai um desconto que ela não reconhece. Ela acha que é assim mesmo, que o INSS desconta porque quer." },
+          { t: "11–20s", stage: "A tensão sobe", txt: "Aí o neto olha o extrato e descobre: tem desconto pingando há meses, de uma coisa que ela nem lembra de ter assinado." },
+          { t: "20–26s", stage: "A virada · só no fim", txt: "Isso acontece em muita casa aqui da região — e ninguém explica pra ela o que é, nem se dá pra resolver." },
+          { t: "26–30s", stage: "CTA · um só", txt: "Comenta EXTRATO aqui, que eu te mostro onde olhar o desconto no benefício dela." }
+        ],
+        tela: ["TEM DESCONTO QUE ELA NEM LEMBRA DE TER ASSINADO"],
+        cta: "Comenta EXTRATO aqui, que eu te mostro onde olhar o desconto no benefício dela.",
+        kw: "COMENTAR · EXTRATO",
+        direcao: ["Falar como quem avisa um amigo, olhando firme pra câmera; mostrar um extrato genérico desfocado na mão, sem dados reais de ninguém.", "Segure a descoberta até o meio-final: o que o neto encontra no extrato é o que prende até o fim.", "Feche direto no CTA de comando único — sem acrescentar outro pedido."],
+        legenda: "Sua mãe, seu pai, sua avó: olha o extrato do benefício deles hoje. Desconto que ninguém reconhece merece explicação. Comenta EXTRATO 👇 #creditiitapaje #inss #aposentados #itapaje"
+      }
+    ];
+
     var WA_LINK = "https://wa.me/5585994409719";
     var viewOffset = 0; // dias a partir de hoje
     var toastTimer = null;
@@ -723,13 +767,17 @@
     function render(){
       var today = new Date();
       var view = new Date(today.getFullYear(), today.getMonth(), today.getDate() + viewOffset);
-      var pair = PAIRS[pairIndexFor(view)];
+      var basePair = PAIRS[pairIndexFor(view)];
+      var isExtraDay = dayDiff(view, EXTRA_DATE) === 0;
+      var pair = isExtraDay ? basePair.concat(EXTRA_TODAY) : basePair.slice();
       currentPair = pair;
       document.getElementById("datePill").textContent = (viewOffset === 0 ? "Hoje · " : "") + fmtDate(view);
+      var cp = document.getElementById("countPill");
+      if (cp) cp.textContent = isExtraDay ? pair.length + " Reels para gravar · 2 do dia + 2 EXTRA" : pair.length + " Reels para gravar";
       document.getElementById("dayLabel").textContent =
-        viewOffset === 0 ? "Reels de hoje" :
+        viewOffset === 0 ? (isExtraDay ? "Reels de hoje + par EXTRA" : "Reels de hoje") :
         viewOffset === 1 ? "Amanhã" :
-        viewOffset === -1 ? "Ontem" : fmtDate(view);
+        viewOffset === -1 ? "Ontem" : (isExtraDay ? fmtDate(view) + " · com par EXTRA" : fmtDate(view));
       document.getElementById("reels").innerHTML = pair.map(function(r, i){ return reelCard(r, i + 1); }).join("");
       bindCardButtons();
       renderRegistry();
@@ -749,6 +797,17 @@
             (isToday ? '<span class="used-tag">HOJE</span>' : '') +
           '</div>';
         }
+      }
+      for (var e = 0; e < EXTRA_TODAY.length; e++){
+        var er = EXTRA_TODAY[e];
+        var ed = EXTRA_DATE;
+        var eToday = dayDiff(new Date(), ed) === 0;
+        html += '<div class="used-item">' +
+          '<div class="used-date">' + fmtShort(ed) + '</div>' +
+          '<div><div class="used-cover">' + esc(er.capa[0]) + ' ' + esc(er.capa[1]) + '</div>' +
+          '<div class="used-hook">Gancho: “' + esc(er.roteiro[0].txt) + '” · CTA único: ' + esc(er.kw) + ' · Par EXTRA de retenção</div></div>' +
+          '<span class="used-tag">EXTRA</span>' + (eToday ? '<span class="used-tag">HOJE</span>' : '') +
+        '</div>';
       }
       document.getElementById("usedList").innerHTML = html;
     }
