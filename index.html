@@ -215,85 +215,35 @@
       .btn-copy{ background:var(--surface); color:var(--ink); border-color:var(--line); }
       .btn-wa{ background:#1faa55; color:#fff; text-decoration:none; }
 
-      /* ---------- O Cérebro do Montador · 4 filtros ---------- */
-      .brain{
-        margin-top:22px; background:#0d0d0d; color:#eee;
-        border-radius:var(--radius); padding:24px 20px 20px;
-        border-bottom:6px solid var(--yellow);
+      /* ---------- Gancho e Virada em destaque ---------- */
+      .gancho{
+        background:var(--surface-2); border-radius:12px; padding:14px 16px;
       }
-      .brain-kicker{
-        font-size:.74rem; font-weight:900; letter-spacing:.16em; text-transform:uppercase; color:var(--yellow); margin:0 0 8px;
+      .gancho p{ margin:0; font-size:1.1rem; font-weight:800; line-height:1.42; color:var(--ink); }
+      .virada{
+        background:#0d0d0d; color:#f5f5f2; border-radius:12px; padding:14px 16px;
+        border-bottom:4px solid var(--yellow);
       }
-      .brain h2{
-        font-family:"Anton", sans-serif; font-weight:400; text-transform:uppercase;
-        font-size:clamp(1.55rem, 5vw, 2.3rem); line-height:1.08; margin:0 0 10px; color:#fff;
-      }
-      .brain h2 em{ font-style:normal; color:var(--yellow); }
-      .brain .brain-intro{ margin:0; color:#d8d8d2; font-size:.96rem; max-width:72ch; }
-      .brain .brain-intro strong{ color:#fff; }
-      .brain-grid{ display:grid; grid-template-columns:1fr; gap:14px; margin-top:18px; }
-      @media (min-width:860px){ .brain-grid{ grid-template-columns:1fr 1fr; } }
-      .filter{
-        background:#191919; border:1.5px solid #333; border-radius:12px; padding:18px;
-      }
-      .filter-head{ display:flex; align-items:flex-start; gap:12px; margin-bottom:10px; }
-      .filter-num{
-        flex:none; width:42px; height:42px; border-radius:10px;
-        background:var(--yellow); color:#0d0d0d;
-        font-family:"Anton", sans-serif; font-size:1.15rem;
-        display:flex; align-items:center; justify-content:center;
-      }
-      .filter h3{ margin:0; font-size:1.02rem; line-height:1.25; color:#fff; }
-      .filter h3 span{ display:block; font-size:.78rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--yellow); margin-top:3px; }
-      .filter p{ margin:0 0 10px; font-size:.92rem; color:#d8d8d2; }
-      .filter p strong, .filter li strong{ color:#fff; }
-      .filter ul{ margin:0; padding-left:18px; }
-      .filter li{ font-size:.9rem; color:#d8d8d2; margin-bottom:6px; }
-      .warren-moves{ list-style:none; margin:12px 0 0; padding:0; display:flex; flex-direction:column; gap:8px; }
-      .warren-moves li{
-        display:flex; gap:10px; align-items:flex-start; margin:0;
-        background:#111; border:1px solid #2c2c2c; border-radius:9px; padding:10px 11px;
-      }
-      .warren-letter{
-        flex:none; width:26px; height:26px; border-radius:7px;
-        background:var(--yellow); color:#0d0d0d; font-weight:900; font-size:.82rem;
-        display:flex; align-items:center; justify-content:center; margin-top:1px;
-      }
-      .warren-moves b{ color:#fff; display:block; font-size:.9rem; }
-      .warren-moves span{ font-size:.86rem; color:#c9c9c3; }
-      .brain-check{
-        margin-top:16px; background:var(--yellow); color:#0d0d0d; border-radius:10px; padding:14px 16px;
-        font-size:.94rem; font-weight:700; line-height:1.5;
-      }
-      .brain-check strong{ font-weight:900; }
-      .brain-local{
-        margin-top:12px; background:#191919; border:1.5px solid var(--yellow); border-radius:10px; padding:14px 16px;
-        font-size:.94rem; font-weight:700; line-height:1.55; color:#f2f2ee;
-      }
-      .brain-local strong{ color:var(--yellow); font-weight:900; }
+      .virada .sec-title{ color:var(--yellow); }
+      .virada .sec-title::after{ background:#333; }
+      .virada p{ margin:0; font-size:1rem; line-height:1.55; }
 
-      /* Selo de Warren dentro de cada Reel */
-      .warren-badge{
-        border:1.5px solid #0d0d0d; border-radius:10px; padding:11px 13px;
-        background:var(--surface); display:flex; flex-direction:column; gap:2px;
+      /* ---------- Crivo dos gurus · letras pequenas, embaixo de cada Reel ---------- */
+      .crivo-partes{ border-top:1px dashed var(--line); padding-top:10px; }
+      .crivo-partes h4{
+        margin:0 0 6px; font-size:.68rem; font-weight:900; letter-spacing:.14em;
+        text-transform:uppercase; color:var(--ink-faint);
       }
-      @media (prefers-color-scheme: dark){ .warren-badge{ border-color:var(--yellow); } }
-      .warren-badge .warren-label{
-        font-size:.7rem; font-weight:900; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint);
-      }
-      .warren-badge strong{ font-size:.96rem; color:var(--ink); }
-      .warren-badge strong .warren-chip{
-        display:inline-block; background:#0d0d0d; color:var(--yellow); border-radius:6px;
-        padding:2px 8px; margin-right:7px; font-size:.8rem; letter-spacing:.04em;
-      }
-      @media (prefers-color-scheme: dark){ .warren-badge strong .warren-chip{ background:var(--yellow); color:#0d0d0d; } }
-      .warren-badge .warren-why{ font-size:.88rem; color:var(--ink-soft); }
+      .crivo-partes ul{ list-style:none; margin:0; padding:0; }
+      .crivo-partes li{ font-size:.74rem; line-height:1.55; color:var(--ink-faint); margin-bottom:3px; }
+      .crivo-partes li b{ color:var(--ink-soft); font-weight:800; }
 
-      /* Crivo dos 4 filtros dentro do cartão */
-      .crivo{
-        background:var(--yellow); color:#0d0d0d; border-radius:10px; padding:12px 14px;
+      /* ---------- Método · resumo pequeno no fim da página ---------- */
+      .metodo-fim{
+        margin-top:26px; border-top:1.5px solid var(--line); padding-top:14px;
+        font-size:.78rem; line-height:1.65; color:var(--ink-faint);
       }
-      .crivo p{ margin:0; font-size:.9rem; font-weight:700; line-height:1.55; }
+      .metodo-fim strong{ color:var(--ink-soft); }
 
       /* Registro de descartados */
       .registry .used-item.discarded{ opacity:.6; }
@@ -396,7 +346,7 @@
           <div class="wordmark">CREDITI<span>Veículos e Soluções Financeiras · Itapajé-CE</span></div>
         </div>
         <h1>Montador de <em>Reels</em></h1>
-        <p>Dois roteiros novos por dia, montados em cima das dores reais de quem procura crédito: parcela que assusta, golpe que apavora, margem que libera. Capa forte, fala curta de até 30 segundos e <strong style="color:#fff">um único comando no CTA</strong> por Reel — ou comentar, ou salvar o WhatsApp, ou compartilhar, ou seguir. Nunca dois juntos. O par de hoje (12/12) é o <strong style="color:#fff">primeiro criado já passando pelo crivo dos 4 filtros</strong> — os 6 Reels feitos hoje antes do método entrar foram descartados e estão marcados como DESCARTADOS no registro, pra nunca serem refeitos. O Reel 2 foi <strong style="color:#fff">corrigido pra realidade de Itapajé</strong>: aqui não tem aluguel de moto — tem <strong style="color:#fff">mototaxistas</strong> — e a versão antiga entrou no registro como DESCARTADA por erro de realidade local. Os Reels nascem da <strong style="color:#fff">vida real brasileira fora do banco</strong> — mercadinho, lotérica, grupo da família, nome emprestado — e o produto só entra no fim, como alívio. E nenhum Reel entra sem passar pelos <strong style="color:#fff">4 filtros do Cérebro do Montador</strong> — Warren, Schwartz, MrBeast e Hormozi + Ícaro — na seção logo abaixo, com o movimento de Warren indicado em cada cartão.</p>
+        
         <div class="todayline">
           <span class="datepill" id="datePill">Hoje</span>
           <span class="countpill" id="countPill">2 Reels para gravar</span>
@@ -413,82 +363,15 @@
         <span class="daylabel" id="dayLabel"></span>
       </nav>
 
-      <section class="brain" aria-label="O Cérebro do Montador — os 4 filtros">
-        <p class="brain-kicker">Método oficial e permanente · aprovado em 12/12/2026</p>
-        <h2>O Cérebro do Montador — <em>os 4 filtros</em></h2>
-        <p class="brain-intro">Todo Reel novo, a partir de agora, <strong>só entra no Montador se passar pelos 4 filtros abaixo</strong>. E cada Reel do dia indica, no próprio cartão, <strong>em qual dos 5 movimentos de Warren ele se apoia</strong> — é o primeiro filtro, e nenhum Reel nasce sem ele.</p>
-
-        <div class="brain-grid">
-          <article class="filter">
-            <div class="filter-head">
-              <div class="filter-num">1</div>
-              <h3>Blair Warren <span>A bússola · persuasão em uma frase</span></h3>
-            </div>
-            <p>As pessoas fazem qualquer coisa por quem faz uma destas 5 coisas por elas. <strong>Cada Reel nasce de UM movimento só</strong> — é ele que decide a cena, o gancho e o inimigo:</p>
-            <ul class="warren-moves">
-              <li><span class="warren-letter">A</span><div><b>Encoraja os sonhos delas</b><span>O carro próprio, a moto do trabalho, a casa em paz.</span></div></li>
-              <li><span class="warren-letter">B</span><div><b>Justifica os fracassos delas</b><span>“Não foi você — foi a parcela errada. Ninguém te explicou.”</span></div></li>
-              <li><span class="warren-letter">C</span><div><b>Acalma os medos delas</b><span>Golpe do Pix, nome sujo, benefício bloqueado.</span></div></li>
-              <li><span class="warren-letter">D</span><div><b>Confirma as suspeitas delas</b><span>“O banco esconde isso de propósito.”</span></div></li>
-              <li><span class="warren-letter">E</span><div><b>Ajuda a jogar pedras nos inimigos delas</b><span>Inimigos nomeados: o agiota, o banco que some, o golpista.</span></div></li>
-            </ul>
-          </article>
-
-          <article class="filter">
-            <div class="filter-head">
-              <div class="filter-num">2</div>
-              <h3>Eugene Schwartz <span>O desejo · canalizar, nunca criar</span></h3>
-            </div>
-            <p>Ninguém cria desejo: <strong>só se canaliza o que já existe na cabeça da pessoa</strong>. Por isso:</p>
-            <ul>
-              <li><strong>Proibido abrir o Reel pelo produto.</strong> Abrir sempre pelo desejo ou pelo medo que a pessoa já acordou sentindo.</li>
-              <li><strong>Respeitar o nível de consciência:</strong> quem nem sabe que tem um problema recebe <strong>cena e dor</strong>; quem já está comparando recebe <strong>caminho e prova</strong>.</li>
-              <li>O produto só aparece no fim, como o alívio da cena que a pessoa já viveu.</li>
-            </ul>
-          </article>
-
-          <article class="filter">
-            <div class="filter-head">
-              <div class="filter-num">3</div>
-              <h3>MrBeast <span>A retenção · segundo a segundo</span></h3>
-            </div>
-            <p><strong>Cada segundo renova o contrato com quem assiste.</strong> Se um trecho não dá motivo pro próximo, ele é reescrito:</p>
-            <ul>
-              <li>O gancho abre uma <strong>pergunta que não se resolve</strong> — a resposta não vem no meio.</li>
-              <li>A tensão <strong>escala a cada trecho</strong>: vergonha, medo ou raiva crescendo frase a frase.</li>
-              <li>A <strong>virada só nos últimos segundos</strong>, junto do CTA de comando único.</li>
-            </ul>
-          </article>
-
-          <article class="filter">
-            <div class="filter-head">
-              <div class="filter-num">4</div>
-              <h3>Alex Hormozi + Ícaro de Carvalho <span>A oferta e a fala</span></h3>
-            </div>
-            <p>A saída apresentada precisa parecer <strong>o caminho óbvio</strong> — e ser falada como conversa, não como anúncio:</p>
-            <ul>
-              <li><strong>Fácil de entender</strong>, sem promessa de aprovação, valor ou prazo — a liberação depende da análise.</li>
-              <li>Na <strong>linguagem da própria audiência de Itapajé</strong>, do jeito que ela fala em casa, no trabalho e no grupo da família.</li>
-              <li>A pessoa tem que sentir que <strong>pensou aquilo sozinha</strong> — e a Crediti vira a referência que ela procura quando o assunto é banco, crédito e dinheiro.</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="brain-check"><strong>Conferência antes de entrar:</strong> Warren — nasceu de 1 movimento? · Schwartz — abriu pelo desejo/medo, não pelo produto? · MrBeast — cada trecho puxa o próximo e a virada ficou pro fim? · Hormozi + Ícaro — a saída é o caminho óbvio, falado na língua da audiência? Se um filtro falhar, o Reel não entra: reescreve.</div>
-
-        <div class="brain-local"><strong>Regra de realidade local — Itapajé e região:</strong> toda cena passa pela conferência de realidade local antes de entrar. Se a prática não existe em Itapajé e região, a cena não entra — mesmo que exista em capital. Exemplo que já derrubou um Reel: <strong>não existe aluguel de moto em Itapajé — aqui tem mototaxistas</strong>, e é no ponto de mototáxi que a cena tem que acontecer.</div>
-      </section>
+      
 
       <section class="reels" id="reels"></section>
 
-      <section class="rule-strip" style="margin-top:22px;" aria-label="Regra de retenção">
-        <h3>Regra de retenção — vale para todo Reel a partir de agora</h3>
-        <p><strong style="color:#fff;">Prender até o fim não é sorte, é estrutura:</strong> 1) o gancho abre uma pergunta ou uma curiosidade <strong style="color:#fff;">sem entregar a resposta</strong> — a resposta só vem no fim; 2) a cena do meio <strong style="color:#fff;">escala em tensão</strong> — vergonha, medo ou raiva crescendo a cada frase; 3) a <strong style="color:#fff;">virada e o alívio só aparecem nos últimos segundos</strong>, junto do CTA de comando único. Se o roteiro entregar a resposta no meio, ele não entra no Montador. O par de hoje (12/12) já nasceu passando pelo crivo dos 4 filtros do método, nessa estrutura e da fonte nova: sai o catálogo de produtos, entra a vida real brasileira fora do banco, com o produto aparecendo só no fim, como alívio da cena.</p>
-      </section>
+      
 
       <section class="panel registry" style="margin-top:26px;">
         <h3>Já usados — não repetir</h3>
-        <p>Registro de todos os assuntos, capas e ganchos que já entraram no Montador. Assunto que está aqui <strong>não volta</strong>: cada dia nasce de uma cena nova do dia a dia — fila, benefício que não cai, boleto vencendo, nome negado na hora da compra, parcela que assusta, golpe, vergonha de pedir emprestado — e a Crediti entra como o alívio. E cada CTA tem um comando só, direto e amarrado na cena do Reel: nada de empilhar comentar + salvar + chamar na mesma frase. Nova fonte dos assuntos: a vida real brasileira fora do banco — mercadinho, lotérica, grupo da família, nome emprestado — com o produto entrando só no fim, como alívio. Os 6 Reels criados em 12/12/2026 antes do método entrar estão no fim do registro marcados como <strong>DESCARTADOS</strong>: continuam aqui só pra nunca serem refeitos — não contam como Reels válidos. No fim do registro também está a versão antiga do Reel 2 de hoje, “ELE ENTREGA DE BICICLETA”, marcada como <strong>DESCARTADA por erro de realidade local</strong>: a cena falava em aluguel de moto, que não existe em Itapajé — aqui tem mototaxistas — e foi substituída por “O PONTO TÁ CHEIO. ELE, A PÉ”.</p>
+        <p>Registro de assuntos, capas e ganchos que já entraram no Montador — o que está aqui <strong>não volta</strong>. Os marcados como DESCARTADOS ficam só pra nunca serem refeitos.</p>
         <div id="usedList"></div>
       </section>
 
@@ -516,12 +399,13 @@
         </section>
       </div>
 
-      <section class="rule-strip">
-        <h3>A regra de ouro dos assuntos + retenção</h3>
-        <p>Cada roteiro nasce de uma reclamação real que o público joga nos comentários dos bancos e das financeiras: parcela escondida, atendimento que some, golpe que ninguém explica, benefício bloqueado sem aviso. A Crediti entra como quem resolve e orienta — sem prometer aprovação, valor ou prazo, porque a liberação sempre depende da análise. E agora com a regra de retenção valendo no Montador inteiro: pergunta aberta no gancho, tensão que escala e virada só no fim. Crédito com responsabilidade.</p>
+      
+
+            <section class="metodo-fim" aria-label="O método, em resumo">
+        <strong>O método — os 4 filtros, em resumo:</strong> Warren, a bússola — cada Reel nasce de 1 dos 5 movimentos (encorajar o sonho, justificar o fracasso, acalmar o medo, confirmar a suspeita, inimigo nomeado) · Schwartz — canalizar o desejo ou o medo que a pessoa já acorda sentindo, nunca abrir pelo produto · MrBeast — retenção segundo a segundo: pergunta aberta no gancho e virada só no fim · Hormozi + Ícaro — saída óbvia, na fala da audiência, sem promessa de aprovação, valor ou prazo: a liberação depende da análise. E toda cena passa pela conferência de realidade local: o que não existe em Itapajé e região não entra — aqui não tem aluguel de moto, tem mototaxistas.
       </section>
 
-      <footer>
+<footer>
         <strong>Crediti</strong> · Crédito com responsabilidade · Itapajé-CE e região<br />
         Simulações pelo WhatsApp: Samila (85) 99440-9719 · Marcelino (85) 99203-2558
       </footer>
@@ -558,7 +442,7 @@
         {
           tema: "O salário que some nos 3 primeiros dias",
           warren: { letra: "B", nome: "Justifica os fracassos", pq: "A culpa não é da pessoa; o mês dela já nasce comprometido." },
-          cena: "A cena: cai o salário e, em três dias, ele já foi embora — aluguel, luz, parcela, cartão, mercado — antes da pessoa escolher qualquer coisa. Schwartz: o desejo que ela já acorda sentindo é chegar no fim do mês sem desespero; nível de consciência: ela sabe que o dinheiro some, não sabe pra onde.",
+          cena: "A cena: cai o salário e, em três dias, ele já foi embora — aluguel, luz, parcela, cartão, mercado — antes da pessoa escolher qualquer coisa.",
           capa: ["SEU SALÁRIO", "MORRE NO DIA 10"],
           roteiro: [
             { t: "0–3s", stage: "Gancho · a revelação", txt: "Não é que você ganha pouco. É que o seu mês acaba no dia 3 — você só percebe no dia 10." },
@@ -572,12 +456,19 @@
           kw: "SALVAR O WHATSAPP",
           direcao: ["Fale como quem revela um segredo, contando os dias nos dedos (1, 2, 3).", "No trecho final, tom de alívio — não de venda."],
           legenda: "Você não é descontrolado. Seu salário é que sai antes de você escolher. Salva o WhatsApp da tela e vamos olhar os seus 3 primeiros dias 👆 #creditiitapaje #itapaje #salario",
+          crivoPartes: [
+            { p: "Capa", n: "Warren B · Justifica os fracassos — o título acusa o calendário, não a pessoa: o mês acaba no dia 3, ela só percebe no dia 10." },
+            { p: "Gancho", n: "Schwartz: canaliza o desejo que ele já acorda sentindo (chegar ao fim do mês em paz), sem citar produto · MrBeast: a revelação do “dia 3” abre a pergunta e não entrega a resposta." },
+            { p: "Roteiro", n: "MrBeast: cada trecho escala — o salário some em 3 dias, a geladeira esvazia, a culpa aparece — e puxa o próximo segundo." },
+            { p: "Virada", n: "MrBeast: só aos 19–26s — organizar os 3 primeiros dias mostra onde o mês vaza, e o crédito bem montado vira fôlego, não outra corda no pescoço." },
+            { p: "CTA", n: "Hormozi + Ícaro: um comando só (salvar o WhatsApp), saída óbvia falada na língua do povo, sem promessa." }
+          ],
           crivo: "Warren (b) justificar fracasso ✓ · Schwartz: desejo existente (paz até o fim do mês), sem abrir por produto ✓ · MrBeast: a revelação “dia 3” só se explica no meio e a saída só no fim ✓ · Hormozi+Ícaro: caminho óbvio, na fala do povo, sem promessa ✓"
         },
         {
           tema: "O ponto tá cheio, ele tá a pé",
           warren: { letra: "A", nome: "Encoraja os sonhos", pq: "Trabalhar de mototaxista na própria cidade, com a moto dele — o ponto virando o trabalho dele de verdade." },
-          cena: "A cena: todo dia ele passa no ponto de mototáxi de Itapajé e vê os mesmos mototaxistas saindo com passageiro, corrida atrás de corrida — ele conhece cada rua, cada atalho e cada horário de pico, só não tem a moto pra trabalhar nelas, e fica esperando bico. Schwartz: o desejo que ele já acorda sentindo é trabalhar de mototaxista na própria cidade; nível de consciência: conhece a cidade inteira, acha que sem a moto não tem como começar.",
+          cena: "A cena: todo dia ele passa no ponto de mototáxi de Itapajé e vê os mesmos mototaxistas saindo com passageiro, corrida atrás de corrida — ele conhece cada rua, cada atalho e cada horário de pico, só não tem a moto pra trabalhar nelas, e fica esperando bico.",
           capa: ["O PONTO TÁ CHEIO.", "ELE, A PÉ"],
           roteiro: [
             { t: "0–3s", stage: "Gancho · a cena", txt: "Todo dia ele passa no ponto de mototáxi e vê os mesmos caras saindo com passageiro. Ele conhece todas as ruas — só não tem a moto." },
@@ -591,6 +482,13 @@
           kw: "COMENTAR · MOTO",
           direcao: ["Gravar perto de um ponto de mototáxi de Itapajé (sem expor rosto de terceiros sem permissão).", "Começar olhando pro ponto e fechar pra câmera no “a moto é dele”."],
           legenda: "Ele conhece cada rua de Itapajé — só falta a ferramenta pra trabalhar nelas. Comenta MOTO que eu te mostro o primeiro passo 👇 #creditiitapaje #mototaxi #moto #itapaje",
+          crivoPartes: [
+            { p: "Capa", n: "Warren A · Encoraja os sonhos — o ponto cheio de mototaxistas é o futuro dele, dito em duas linhas." },
+            { p: "Gancho", n: "Schwartz: canaliza o desejo que ele já sente (trabalhar de mototaxista na própria cidade), sem abrir por produto · MrBeast: a cena abre sem explicar como ele sai dela." },
+            { p: "Roteiro", n: "MrBeast: a tensão sobe — corrida atrás de corrida dos outros, ele só no bico, sem dia certo nem valor certo." },
+            { p: "Virada", n: "MrBeast: só aos 19–26s — parcela tem data e tem fim; no fim, a moto é dele e o ponto vira o trabalho dele de verdade." },
+            { p: "CTA", n: "Hormozi + Ícaro: um comando só (comentar MOTO), realidade local verdadeira — mototaxistas de Itapajé — e sem promessa de aprovação." }
+          ],
           crivo: "Warren (a) encorajar o sonho ✓ · Schwartz: desejo existente (trabalhar de mototaxista na própria cidade), sem abrir por produto ✓ · MrBeast: a virada “parcela tem fim” só chega aos 19s ✓ · Hormozi+Ícaro: realidade local verdadeira (mototaxistas de Itapajé), conta simples, sem promessa de aprovação ✓"
         }
       ],
@@ -871,21 +769,37 @@
       }
     }
 
+    function crivoPartesHtml(reel){
+      var parts = reel.crivoPartes;
+      if (!parts){
+        parts = [
+          { p: "Capa", n: "Warren " + reel.warren.letra + " · " + reel.warren.nome + " — " + reel.warren.pq },
+          { p: "Gancho", n: "Schwartz: abre pelo desejo ou medo que a pessoa já acorda sentindo, sem citar produto · MrBeast: pergunta aberta, sem entregar a resposta." },
+          { p: "Roteiro", n: "MrBeast: cada trecho dá motivo pro próximo; a tensão sobe frase a frase." },
+          { p: "Virada", n: "MrBeast: guardada pro trecho final do roteiro — é o alívio da cena, não vem no meio." },
+          { p: "CTA", n: "Hormozi + Ícaro: um comando só (" + reel.kw.toLowerCase() + "), na fala da audiência, sem promessa — a liberação depende da análise." }
+        ];
+      }
+      var items = parts.map(function(x){
+        return '<li><b>' + esc(x.p) + ':</b> ' + esc(x.n) + '</li>';
+      }).join("");
+      return '<div class="crivo-partes"><h4>Crivo dos gurus · parte por parte</h4><ul>' + items + '</ul></div>';
+    }
+
     function reelCard(reel, num){
-      var scriptHtml = reel.roteiro.map(function(seg){
+      var segs = reel.roteiro;
+      var gancho = segs[0];
+      var viradaIdx = -1;
+      for (var vi = 1; vi < segs.length; vi++){
+        if (/virada/i.test(segs[vi].stage)) { viradaIdx = vi; break; }
+      }
+      if (viradaIdx < 0) viradaIdx = segs.length - 2;
+      var virada = segs[viradaIdx];
+      var meioHtml = segs.slice(1, viradaIdx).map(function(seg){
         return '<li><span class="time">' + esc(seg.t) + '</span><p><span class="stage">' + esc(seg.stage) + '</span>' + esc(seg.txt) + '</p></li>';
       }).join("");
-      var warrenHtml = reel.warren ?
-        '<div><p class="sec-title">Filtro 1 · Movimento de Warren deste Reel</p>' +
-        '<div class="warren-badge"><span class="warren-label">Blair Warren · a bússola</span>' +
-        '<strong><span class="warren-chip">' + esc(reel.warren.letra) + '</span>' + esc(reel.warren.nome) + '</strong>' +
-        '<span class="warren-why">' + esc(reel.warren.pq) + '</span></div></div>' : '';
-      var crivoHtml = reel.crivo ?
-        '<div><p class="sec-title">Crivo dos 4 filtros</p>' +
-        '<div class="crivo"><p>' + esc(reel.crivo) + '</p></div></div>' : '';
       var telaHtml = reel.tela.map(function(s){ return '<span>' + esc(s) + '</span>'; }).join("");
       var dirHtml = reel.direcao.map(function(s){ return '<li>' + esc(s) + '</li>'; }).join("");
-      var fullScript = reel.roteiro.map(function(seg){ return seg.txt; }).join("\n\n");
       return '' +
       '<article class="reel">' +
         '<div class="reel-head"><div class="reel-num">R' + num + '</div><div>' +
@@ -895,14 +809,13 @@
           '<div class="plate"><span class="l1">' + esc(reel.capa[0]) + '</span><span class="l2">' + esc(reel.capa[1]) + '</span></div>' +
         '</div></div>' +
         '<div class="reel-body">' +
-          '<div><p class="sec-title">A cena (o que a pessoa vive)</p><p class="dor">' + esc(reel.cena) + '</p></div>' +
-          warrenHtml +
-          crivoHtml +
-          '<div><p class="sec-title">Roteiro falado</p><ol class="script">' + scriptHtml + '</ol></div>' +
-          '<div><p class="sec-title">Texto na tela</p><div class="screen-texts">' + telaHtml + '</div></div>' +
+          '<div class="gancho"><p class="sec-title">Gancho · ' + esc(gancho.t) + '</p><p>“' + esc(gancho.txt) + '”</p></div>' +
+          '<div><p class="sec-title">Roteiro</p><ol class="script">' + meioHtml + '</ol></div>' +
+          '<div class="virada"><p class="sec-title">Virada · ' + esc(virada.t) + '</p><p>' + esc(virada.txt) + '</p></div>' +
           '<div class="cta"><p class="sec-title">CTA · um único, falado no fim</p><p>“' + esc(reel.cta) + '”</p>' +
-            '<span class="kw">AÇÃO ÚNICA: ' + esc(reel.kw) + '</span>' +
-            '<small>Um comando só, direto e amarrado na cena deste Reel. Nunca empilhar comentar + salvar o WhatsApp + chamar na mesma frase.</small></div>' +
+            '<span class="kw">AÇÃO ÚNICA: ' + esc(reel.kw) + '</span></div>' +
+          '<div><p class="sec-title">A cena (o que a pessoa vive)</p><p class="dor">' + esc(reel.cena) + '</p></div>' +
+          '<div><p class="sec-title">Texto na tela</p><div class="screen-texts">' + telaHtml + '</div></div>' +
           '<div><p class="sec-title">Direção de gravação</p><ul class="direcao">' + dirHtml + '</ul></div>' +
           '<div><p class="sec-title">Legenda pronta</p><div class="legenda">' + esc(reel.legenda) + '</div></div>' +
           '<div class="actions">' +
@@ -911,9 +824,9 @@
             '<button type="button" class="btn btn-copy" data-copy-roteiro="' + (num - 1) + '">Copiar roteiro</button>' +
             '<a class="btn btn-wa" href="' + WA_LINK + '" target="_blank" rel="noopener">WhatsApp da simulação</a>' +
           '</div>' +
+          crivoPartesHtml(reel) +
         '</div>' +
-      '</article>' +
-      '<!--script-store-' + num + '-->';
+      '</article>';
     }
 
     var currentPair = [];
