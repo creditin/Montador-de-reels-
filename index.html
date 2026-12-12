@@ -309,7 +309,7 @@
           <div class="wordmark">CREDITI<span>Veículos e Soluções Financeiras · Itapajé-CE</span></div>
         </div>
         <h1>Montador de <em>Reels</em></h1>
-        <p>Dois roteiros novos por dia, montados em cima das dores reais de quem procura crédito: parcela que assusta, golpe que apavora, margem que libera. Capa forte, fala curta de até 30 segundos e <strong style="color:#fff">um único comando no CTA</strong> por Reel — ou comentar, ou salvar o WhatsApp, ou compartilhar, ou seguir. Nunca dois juntos. Hoje tem <strong style="color:#fff">par EXTRA</strong> com estrutura de retenção total.</p>
+        <p>Dois roteiros novos por dia, montados em cima das dores reais de quem procura crédito: parcela que assusta, golpe que apavora, margem que libera. Capa forte, fala curta de até 30 segundos e <strong style="color:#fff">um único comando no CTA</strong> por Reel — ou comentar, ou salvar o WhatsApp, ou compartilhar, ou seguir. Nunca dois juntos. Hoje tem <strong style="color:#fff">dois pares EXTRA</strong> — e o par EXTRA 2 muda a fonte dos assuntos: nada de começar pelo catálogo de produtos. Os Reels nascem da <strong style="color:#fff">vida real brasileira fora do banco</strong> — mercadinho, lotérica, grupo da família, nome emprestado — e o produto só entra no fim, como alívio.</p>
         <div class="todayline">
           <span class="datepill" id="datePill">Hoje</span>
           <span class="countpill" id="countPill">2 Reels para gravar</span>
@@ -330,12 +330,12 @@
 
       <section class="rule-strip" style="margin-top:22px;" aria-label="Regra de retenção">
         <h3>Regra de retenção — vale para todo Reel a partir de agora</h3>
-        <p><strong style="color:#fff;">Prender até o fim não é sorte, é estrutura:</strong> 1) o gancho abre uma pergunta ou uma curiosidade <strong style="color:#fff;">sem entregar a resposta</strong> — a resposta só vem no fim; 2) a cena do meio <strong style="color:#fff;">escala em tensão</strong> — vergonha, medo ou raiva crescendo a cada frase; 3) a <strong style="color:#fff;">virada e o alívio só aparecem nos últimos segundos</strong>, junto do CTA de comando único. Se o roteiro entregar a resposta no meio, ele não entra no Montador. Os dois Reels EXTRA de hoje (12/12) já nasceram nessa estrutura.</p>
+        <p><strong style="color:#fff;">Prender até o fim não é sorte, é estrutura:</strong> 1) o gancho abre uma pergunta ou uma curiosidade <strong style="color:#fff;">sem entregar a resposta</strong> — a resposta só vem no fim; 2) a cena do meio <strong style="color:#fff;">escala em tensão</strong> — vergonha, medo ou raiva crescendo a cada frase; 3) a <strong style="color:#fff;">virada e o alívio só aparecem nos últimos segundos</strong>, junto do CTA de comando único. Se o roteiro entregar a resposta no meio, ele não entra no Montador. Os Reels EXTRA de hoje (12/12) já nasceram nessa estrutura — e o par EXTRA 2 troca a fonte: sai o catálogo de produtos, entra a vida real brasileira fora do banco (nome emprestado pra família, fiado no caderninho do mercadinho), com o produto aparecendo só no fim, como alívio da cena.</p>
       </section>
 
       <section class="panel registry" style="margin-top:26px;">
         <h3>Já usados — não repetir</h3>
-        <p>Registro de todos os assuntos, capas e ganchos que já entraram no Montador. Assunto que está aqui <strong>não volta</strong>: cada dia nasce de uma cena nova do dia a dia — fila, benefício que não cai, boleto vencendo, nome negado na hora da compra, parcela que assusta, golpe, vergonha de pedir emprestado — e a Crediti entra como o alívio. E cada CTA tem um comando só, direto e amarrado na cena do Reel: nada de empilhar comentar + salvar + chamar na mesma frase.</p>
+        <p>Registro de todos os assuntos, capas e ganchos que já entraram no Montador. Assunto que está aqui <strong>não volta</strong>: cada dia nasce de uma cena nova do dia a dia — fila, benefício que não cai, boleto vencendo, nome negado na hora da compra, parcela que assusta, golpe, vergonha de pedir emprestado — e a Crediti entra como o alívio. E cada CTA tem um comando só, direto e amarrado na cena do Reel: nada de empilhar comentar + salvar + chamar na mesma frase. Nova fonte dos assuntos: a vida real brasileira fora do banco — mercadinho, lotérica, grupo da família, nome emprestado — com o produto entrando só no fim, como alívio.</p>
         <div id="usedList"></div>
       </section>
 
@@ -686,6 +686,44 @@
       }
     ];
 
+    /* ---------- PAR EXTRA 2 · 12/12/2026 · vida real brasileira, fora do catálogo ---------- */
+    var EXTRA2_TODAY = [
+      {
+        tema: "EXTRA 2 · Emprestou o nome, ficou com a dívida",
+        cena: "A cena: o pedido de nome emprestado dentro da família — dor brasileira clássica, fora de qualquer catálogo de produto. O produto não aparece: o assunto é a vida real, e a Crediti entra só como quem avisa.",
+        capa: ["SEU NOME", "NÃO É FIADOR"],
+        roteiro: [
+          { t: "0–3s", stage: "Gancho · a inversão", txt: "Ele comprou a moto. Quem ficou com o nome sujo foi você." },
+          { t: "3–11s", stage: "A cena escala", txt: "Seu cunhado, seu irmão, seu melhor amigo: “é só emprestar o nome, a parcela eu pago”. Você empresta porque negar pra família parece feio." },
+          { t: "11–20s", stage: "A tensão sobe", txt: "Aí a parcela atrasa. E atrasa de novo. O banco não liga pra ele — liga pra você. A dívida não tá no nome dele — tá no seu." },
+          { t: "20–26s", stage: "A virada · só no fim", txt: "E o pior não é o dinheiro: é perder o crédito e a amizade na mesma tacada. Nome emprestado não se devolve limpo." },
+          { t: "26–30s", stage: "CTA · um só", txt: "Manda esse vídeo pra aquela pessoa que vive pedindo nome emprestado." }
+        ],
+        tela: ["A MOTO É DELE. A DÍVIDA É SUA."],
+        cta: "Manda esse vídeo pra aquela pessoa que vive pedindo nome emprestado.",
+        kw: "COMPARTILHAR O VÍDEO",
+        direcao: ["Tom de aviso entre amigos, balançando a cabeça no “a parcela eu pago”.", "Faça uma pausa antes da virada dos 20s — a perda dupla (o crédito e a amizade) é o que segura até o fim.", "Feche direto no CTA de comando único: mandar o vídeo. Sem acrescentar outro pedido."],
+        legenda: "Emprestar o nome parece ajuda. Até a primeira parcela atrasar. Manda pra quem precisa ouvir isso antes de emprestar o dele 👆 #creditiitapaje #nomelimpo #itapaje"
+      },
+      {
+        tema: "EXTRA 2 · O caderno do mercadinho",
+        cena: "A cena: o fiado da caderneta no mercadinho do bairro — vergonha local, real, que nenhum banco grande enxerga. O crédito só entra no fim, como alívio.",
+        capa: ["A DÍVIDA", "DO CADERNINHO"],
+        roteiro: [
+          { t: "0–3s", stage: "Gancho · a vergonha", txt: "A dívida mais vergonhosa do Brasil não é a do banco. É a do caderninho do mercadinho." },
+          { t: "3–11s", stage: "A cena escala", txt: "Seu nome escrito à caneta, na página que todo mundo do bairro já viu. Oitenta e poucos reais — e você muda de rua pra não passar na porta." },
+          { t: "11–20s", stage: "A tensão sobe", txt: "Não é o valor. É dever onde todo mundo te conhece, onde sua mãe compra, onde seu filho passa todo dia." },
+          { t: "20–26s", stage: "A virada · só no fim", txt: "Muita gente resolve isso com um crédito pequeno, organizado, com parcela que cabe — e volta a comprar de cabeça erguida no mesmo mercadinho." },
+          { t: "26–30s", stage: "CTA · um só", txt: "Salva meu WhatsApp que tá aparecendo na tela, pra gente ver o tamanho de crédito que resolve sua vida sem apertar seu mês." }
+        ],
+        tela: ["NÃO É O VALOR. É A VERGONHA."],
+        cta: "Salva meu WhatsApp que tá aparecendo na tela, pra gente ver o tamanho de crédito que resolve sua vida sem apertar seu mês.",
+        kw: "SALVAR O WHATSAPP",
+        direcao: ["Comece quase rindo da cena conhecida e vá ficando sério — a vergonha é o que prende.", "Na virada, segure o alívio até os 20 segundos: voltar de cabeça erguida no mesmo mercadinho.", "Feche olhando firme pra câmera, no CTA de comando único: salvar o WhatsApp."],
+        legenda: "Quem nunca teve o nome no caderninho que atire a primeira pedra. Dívida pequena também tira a paz — e tem jeito de resolver. Salva o WhatsApp da tela 👆 #creditiitapaje #itapaje #dividas"
+      }
+    ];
+
     var WA_LINK = "https://wa.me/5585994409719";
     var viewOffset = 0; // dias a partir de hoje
     var toastTimer = null;
@@ -769,15 +807,15 @@
       var view = new Date(today.getFullYear(), today.getMonth(), today.getDate() + viewOffset);
       var basePair = PAIRS[pairIndexFor(view)];
       var isExtraDay = dayDiff(view, EXTRA_DATE) === 0;
-      var pair = isExtraDay ? basePair.concat(EXTRA_TODAY) : basePair.slice();
+      var pair = isExtraDay ? basePair.concat(EXTRA_TODAY).concat(EXTRA2_TODAY) : basePair.slice();
       currentPair = pair;
       document.getElementById("datePill").textContent = (viewOffset === 0 ? "Hoje · " : "") + fmtDate(view);
       var cp = document.getElementById("countPill");
-      if (cp) cp.textContent = isExtraDay ? pair.length + " Reels para gravar · 2 do dia + 2 EXTRA" : pair.length + " Reels para gravar";
+      if (cp) cp.textContent = isExtraDay ? pair.length + " Reels para gravar · 2 do dia + 2 EXTRA + 2 EXTRA 2" : pair.length + " Reels para gravar";
       document.getElementById("dayLabel").textContent =
-        viewOffset === 0 ? (isExtraDay ? "Reels de hoje + par EXTRA" : "Reels de hoje") :
+        viewOffset === 0 ? (isExtraDay ? "Reels de hoje + pares EXTRA" : "Reels de hoje") :
         viewOffset === 1 ? "Amanhã" :
-        viewOffset === -1 ? "Ontem" : (isExtraDay ? fmtDate(view) + " · com par EXTRA" : fmtDate(view));
+        viewOffset === -1 ? "Ontem" : (isExtraDay ? fmtDate(view) + " · com pares EXTRA" : fmtDate(view));
       document.getElementById("reels").innerHTML = pair.map(function(r, i){ return reelCard(r, i + 1); }).join("");
       bindCardButtons();
       renderRegistry();
@@ -807,6 +845,17 @@
           '<div><div class="used-cover">' + esc(er.capa[0]) + ' ' + esc(er.capa[1]) + '</div>' +
           '<div class="used-hook">Gancho: “' + esc(er.roteiro[0].txt) + '” · CTA único: ' + esc(er.kw) + ' · Par EXTRA de retenção</div></div>' +
           '<span class="used-tag">EXTRA</span>' + (eToday ? '<span class="used-tag">HOJE</span>' : '') +
+        '</div>';
+      }
+      for (var e2 = 0; e2 < EXTRA2_TODAY.length; e2++){
+        var xr = EXTRA2_TODAY[e2];
+        var xd = EXTRA_DATE;
+        var xToday = dayDiff(new Date(), xd) === 0;
+        html += '<div class="used-item">' +
+          '<div class="used-date">' + fmtShort(xd) + '</div>' +
+          '<div><div class="used-cover">' + esc(xr.capa[0]) + ' ' + esc(xr.capa[1]) + '</div>' +
+          '<div class="used-hook">Gancho: “' + esc(xr.roteiro[0].txt) + '” · CTA único: ' + esc(xr.kw) + ' · Par EXTRA 2 · vida real brasileira</div></div>' +
+          '<span class="used-tag">EXTRA 2</span>' + (xToday ? '<span class="used-tag">HOJE</span>' : '') +
         '</div>';
       }
       document.getElementById("usedList").innerHTML = html;
